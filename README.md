@@ -1,4 +1,8 @@
-# Where to point CRISPR: JEPA vs scGPT for perturbation retrieval
+# Neo Hackathon 2026 -> Blood JEPA
+
+Demo Video: https://youtu.be/uh4AxUN4i0U
+
+Where to point CRISPR: JEPA vs scGPT for perturbation retrieval
 
 We **reimplemented Cell-JEPA** (arXiv 2602.02093: a JEPA student/EMA-teacher objective added to scGPT) on our own pretraining runs, **replicated its three claims**, and then asked a practical question: *given an untested gene, can a model tell a researcher which measured knockdowns it will resemble, and, in reverse, which gene to knock down to get a desired effect?*
 
