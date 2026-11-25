@@ -2,6 +2,10 @@
 
 Demo Video: https://youtu.be/uh4AxUN4i0U
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a40f9c7d-dd24-4bc6-bc30-5c104ee8def5" />
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/2f6adf5d-6099-4bd2-872f-6a8ca9923a23" />
+
 Where to point CRISPR: JEPA vs scGPT for perturbation retrieval
 
 We **reimplemented Cell-JEPA** (arXiv 2602.02093: a JEPA student/EMA-teacher objective added to scGPT) on our own pretraining runs, **replicated its three claims**, and then asked a practical question: *given an untested gene, can a model tell a researcher which measured knockdowns it will resemble, and, in reverse, which gene to knock down to get a desired effect?*
